@@ -1,6 +1,6 @@
 ---
 # yaml-language-server: $schema=https://schema.blue-build.org/recipe-v1.json
-# Published to ghcr.io/realsnowl/bazzy
+# Published to ghcr.io/andsnowl/bazzy
 name: bazzy
 description: Bazzite with a Hyprland session alongside KDE.
 

@@ -46,7 +46,8 @@ modules:
         - pavucontrol
         - network-manager-applet
         - blueman
-        - nwg-bar
+        # nwg-bar: retired from Fedora 45 (still in f44). The power drawer
+        # replaced it; only ⏻'s right click and the drawer's fallback used it.
         # previously layered with rpm-ostree on the host
         - aspell
         - aspell-en
